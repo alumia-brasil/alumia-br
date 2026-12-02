@@ -101,6 +101,8 @@ A versão **0.1.0** já inclui o executor e as ferramentas de compilação. Bast
 
 ## Por dentro da Alumia
 
+> **Versão disponível: 0.1.0, em C/Electron.** Estamos migrando o projeto para Rust + Iced. A nova interface ainda não está disponível para instalar; os downloads e o Homebrew continuam na versão atual. [Acompanhe o que muda e o que falta](docs/evolucao.md).
+
 ![C11](https://img.shields.io/badge/C11-304D73?style=flat-square&logo=c&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-253D59?style=flat-square&logo=electron&logoColor=white)
