@@ -1,6 +1,8 @@
 # Instalar a Alumia
 
-A IDE já inclui as ferramentas para executar e compilar programas BR. A instalação baixa o pacote uma vez. Depois você pode usar o editor, a documentação e o compilador offline. [Baixar a versão mais recente](https://github.com/alumia-brasil/alumia-br/releases/latest)
+Este guia instala a **IDE estável 0.1.0**, que já inclui as ferramentas para executar e compilar programas BR. A instalação baixa o pacote uma vez. Depois você pode usar o editor, a documentação e o compilador offline. [Baixar a IDE estável](https://github.com/alumia-brasil/alumia-br/releases/tag/v0.1.0)
+
+Para a **CLI Rust experimental 0.2.0-dev.1**, use o [guia da prévia](previa-rust.md). Ela tem um pacote separado, somente para macOS Apple Silicon, e não substitui o aplicativo instalado nem o cask do Homebrew.
 
 ## Windows x64
 
@@ -34,6 +36,6 @@ Guarde a pasta extraída inteira. O executável usa as bibliotecas e os recursos
 
 ## Conferir seu download
 
-A página da versão inclui `SHA256SUMS.txt`. Compare a linha do seu pacote com o SHA-256 calculado no seu computador. No Windows, use `Get-FileHash .\Alumia-Setup.exe -Algorithm SHA256` no PowerShell. No Mac, use `shasum -a 256` seguido do nome do ZIP. No Linux, use `sha256sum Alumia-Linux-x64.tar.gz`.
+A página da versão 0.1.0 inclui `SHA256SUMS.txt`. Compare a linha do seu pacote com o SHA-256 calculado no seu computador. No Windows, use `Get-FileHash .\Alumia-Setup.exe -Algorithm SHA256` no PowerShell. No Mac, use `shasum -a 256` seguido do nome do ZIP. No Linux, use `sha256sum Alumia-Linux-x64.tar.gz`. A prévia Rust usa um arquivo `.sha256` ao lado do seu pacote, conforme o guia próprio.
 
 Com a IDE aberta, você já pode calcular as vagas de uma turma e conferir sua primeira saída no Terminal. [Fazer o primeiro exercício](../exemplos/README.md) · [Conhecer os controles da IDE](ide.md)

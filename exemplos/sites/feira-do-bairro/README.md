@@ -1,5 +1,7 @@
 # Feira do Bairro
 
+> Este guia descreve a **IDE Alumia 0.1.0 (C/Electron)**. Para experimentar o executor Rust pelo Terminal, consulte o [guia da CLI 0.2.0-dev.1](../../../docs/previa-rust.md).
+
 Monte o catálogo de uma feira fictícia na Praça da Mangueira. A Alumia serve a página no computador. O visitante pode escolher entre comida e artesanato para ver as barracas de cada categoria.
 
 ## Abra a feira

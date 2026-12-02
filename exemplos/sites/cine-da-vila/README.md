@@ -1,5 +1,7 @@
 # Cine da Vila
 
+> Este guia descreve a **IDE Alumia 0.1.0 (C/Electron)**. Para experimentar o executor Rust pelo Terminal, consulte o [guia da CLI 0.2.0-dev.1](../../../docs/previa-rust.md).
+
 Um cineclube fictício com duas páginas. No cartaz, conheça o filme em destaque. Na programação, consulte os horários dos três curtas de sábado. Os links funcionam com HTML e duas rotas da Alumia.
 
 ## Abrir na IDE

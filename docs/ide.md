@@ -1,5 +1,7 @@
 # Guia da IDE Alumia
 
+> Este guia descreve a **IDE Alumia 0.1.0 (C/Electron)**. Para experimentar o executor Rust pelo Terminal, consulte o [guia da CLI 0.2.0-dev.1](previa-rust.md).
+
 [Apresentação do projeto](../README.md) · [Guia da linguagem](../LINGUAGEM.md) · [Instalação](instalacao.md) · [Praticar com exemplos](../exemplos/README.md)
 
 A IDE reúne editor, executor, compilador e documentação da linguagem em uma janela. A implementação e os pacotes locais ainda usam o nome **BR IDE** durante a transição para Alumia.

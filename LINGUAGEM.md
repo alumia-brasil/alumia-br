@@ -1,5 +1,7 @@
 # Guia da linguagem Alumia
 
+> Este guia descreve a **IDE Alumia 0.1.0 (C/Electron)**. Para experimentar o executor Rust pelo Terminal, consulte o [guia da CLI 0.2.0-dev.1](docs/previa-rust.md).
+
 Referência da sintaxe atual para estudo e consulta. Os programas usam a extensão `.br` e a codificação UTF-8, com ou sem BOM. Arquivos com quebras de linha LF, CRLF e CR têm o mesmo comportamento. Escapes hexadecimais em textos devem formar UTF-8 válido, como `"\xC3\xA9"` para `"é"`.
 
 [Voltar à apresentação](README.md) · [Oficina e exemplos por assunto](exemplos/README.md) · [Usar a IDE](docs/ide.md)

@@ -1,5 +1,7 @@
 # Seu primeiro site com a Alumia
 
+> Este guia descreve a **IDE Alumia 0.1.0 (C/Electron)**. Para experimentar o executor Rust pelo Terminal, consulte o [guia da CLI 0.2.0-dev.1](../../docs/previa-rust.md).
+
 Você vai abrir um site no navegador, testar um formulário e criar uma página com o endereço `/agenda/`. O projeto já vem com a página inicial e a página **Quem somos** prontas.
 
 ## Abra o site

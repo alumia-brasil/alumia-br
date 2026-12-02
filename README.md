@@ -8,8 +8,16 @@ Editor, terminal, compilador e documentação vêm juntos. Dá para estudar offl
 <p align="center">
   <a href="#baixe-para-seu-computador"><img src="https://img.shields.io/badge/Baixar_a_IDE-185540?style=for-the-badge" alt="Baixar a IDE"></a>
   <a href="https://github.com/alumia-brasil/alumia-br/archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Baixar_os_exemplos-725117?style=for-the-badge" alt="Baixar os exemplos em ZIP"></a>
+  <a href="docs/previa-rust.md"><img src="https://img.shields.io/badge/Experimentar_a_CLI_Rust-35465B?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Experimentar a prévia da CLI Rust"></a>
 </p>
 <p align="center"><a href="#seu-primeiro-programa">Primeiro programa</a> · <a href="#projetos-para-o-terminal">Jogos e exercícios</a> · <a href="#sites-para-abrir-no-navegador">Galeria de sites</a> · <a href="LINGUAGEM.md">Referência da linguagem</a></p>
+
+| Quero aprender com a IDE | Quero experimentar o novo executor |
+| --- | --- |
+| **[Alumia 0.1.0](https://github.com/alumia-brasil/alumia-br/releases/tag/v0.1.0)** · aplicativo completo em C/Electron, com editor, compilador e sites. | **[0.2.0-dev.1](https://github.com/alumia-brasil/alumia-br/releases/tag/v0.2.0-dev.1)** · CLI Rust experimental, por enquanto apenas para macOS Apple Silicon. |
+| Pacotes para Windows x64, macOS ARM64/Intel e Linux x64. Veja as [limitações de instalação](docs/instalacao.md). | Uso pelo Terminal, sem interface Iced ou geração de executáveis. [Começar pela CLI](docs/previa-rust.md). |
+
+Os exemplos e as telas abaixo mostram a **IDE 0.1.0**. Todas as versões para download ficam nas [Releases deste repositório](https://github.com/alumia-brasil/alumia-br/releases); o código-fonte da linguagem e da IDE permanece privado.
 
 <a name="seu-primeiro-programa"></a>
 
@@ -101,7 +109,7 @@ A versão **0.1.0** já inclui o executor e as ferramentas de compilação. Bast
 
 ## Por dentro da Alumia
 
-> **Versão disponível: 0.1.0, em C/Electron.** Estamos migrando o projeto para Rust + Iced. A nova interface ainda não está disponível para instalar; os downloads e o Homebrew continuam na versão atual. [Acompanhe o que muda e o que falta](docs/evolucao.md).
+> **IDE estável: 0.1.0, em C/Electron. Prévia: CLI Rust 0.2.0-dev.1.** A migração prevê uma interface desktop em Iced, ainda em desenvolvimento. O Homebrew instala a IDE 0.1.0; a CLI experimental tem download separado. [Acompanhe o que muda e o que falta](docs/evolucao.md).
 
 ![C11](https://img.shields.io/badge/C11-304D73?style=flat-square&logo=c&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -109,6 +117,8 @@ A versão **0.1.0** já inclui o executor e as ferramentas de compilação. Bast
 ![Zig](https://img.shields.io/badge/Zig-E4B84D?style=flat-square&logo=zig&logoColor=222222)
 
 **Executar** usa o executor nativo da linguagem. **Compilar** gera C e usa o Zig incluído para produzir o binário. A interface é feita em TypeScript e Electron. A linguagem tem listas tipadas, funções com parâmetros e retorno, comparações, condições e laços. [Consultar a sintaxe e os limites da versão](LINGUAGEM.md)
+
+Na prévia Rust, o caminho disponível é `.br → análise e tipos → interpretação → Terminal`. A CLI roda sem instalar Rust ou um compilador externo. Só o pacote **macOS ARM64** passou nas verificações de execução; os backends de Windows, Linux e Mac Intel ainda precisam ser implementados. [Ver plataformas e próximos passos](docs/evolucao.md#plataformas-da-previa).
 
 <details>
 <summary><strong>Quando a divisão preserva as casas decimais?</strong></summary>

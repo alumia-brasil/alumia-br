@@ -1,5 +1,7 @@
 # Exemplos de programação em Alumia
 
+> Este guia descreve a **IDE Alumia 0.1.0 (C/Electron)**. Para experimentar o executor Rust pelo Terminal, consulte o [guia da CLI 0.2.0-dev.1](../docs/previa-rust.md).
+
 **Para acompanhar**, [baixe os exemplos em ZIP](https://github.com/alumia-brasil/alumia-br/archive/refs/heads/main.zip), extraia a pasta e use **Arquivo → Abrir** na Alumia para escolher um arquivo `.br`. Se preferir digitar, use **Arquivo → Novo** e substitua o conteúdo do editor. **Executar** ou **F5** roda o exemplo. A saída e os pedidos de entrada ficam na aba **Terminal**.
 
 ## Programas básicos
